@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 3268 //T)",
+      "Bash(nohup python -m uvicorn main:app --host 0.0.0.0 --port 8000)",
+      "Read(//tmp/**)",
+      "Read(//c/xampp/mysql/bin/**)",
+      "Bash(./mysql.exe -u root finvue_db -e \"SHOW TABLES; DESCRIBE capital;\")",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:8000/openapi.json)",
+      "Bash(./mysql.exe -u root finvue_db -e \"DROP TABLE IF EXISTS capital; SHOW TABLES;\")"
+    ]
+  }
+}
